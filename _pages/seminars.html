@@ -1,15 +1,17 @@
 ---
-layout: archive
-title: "Seminars"
+title: Numerical Analysis Seminar
 permalink: /seminars/
-author_profile: true
+class: links
+nav: /misc/
+back: /misc/
+back_title: Misc
+lede: KTH Royal Institute of Technology, 2021–2023
 ---
+<p>I organized the Numerical Analysis (NA) Seminar at KTH from 2021 to 2023. These pages are kept as an archive and have not been updated since July 1, 2023.</p>
 
-This is a webpage for the Numerical Analysis (NA) Seminar I organized at KTH from 2021-2023. This page is not under maintenance as of July 1st, 2023. 
-
-{% include base_path %}
-
-{% for post in site.seminars %}
-  {% include archive-single.html %}
-{% endfor %}
-
+<ul>
+  {%- assign terms = site.seminars | reverse %}
+  {%- for s in terms %}
+  <li><a href="{{ s.url | relative_url }}">{{ s.title }}</a></li>
+  {%- endfor %}
+</ul>

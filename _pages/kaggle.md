@@ -1,8 +1,8 @@
 ---
-layout: archive
 title: "Kaggle"
 permalink: /kaggle/
-author_profile: false
+back: /modeling/
+back_title: Competition in Modeling
 ---
 
 ## Faculty in charge:

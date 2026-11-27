@@ -1,50 +1,44 @@
 ---
-layout: archive
-title: "Teaching"
+title: Teaching
 permalink: /teaching/
-author_profile: true
+class: teaching
 ---
-## WKU
 
-### Fall 2024
-<ul>
-	<li>Math 2415 W08 Calculus I </li>
-	<li>Math 2415 W10 Calculus I</li>
-	<li>Math 3415 W03 Calculus III </li>
-</ul>
+{% comment %}
+  One course per line: `course number` title, then the terms in *italics*.
+  The course number goes in the left margin and the terms are shown in grey.
+{% endcomment %}
 
-## XTU
-### Graduate Course
-<ul>
-	<li>Spring 2024: Mathematical Statistics </li>
-</ul>
+## Wenzhou Kean University
 
-### Undergraduate Course
-<ul>
-	<li>Spring 2024: C Programming </li>
-</ul>
+- `Math 2415` Calculus I *Fall 2024, sections W08 and W10*
+- `Math 3415` Calculus III *Fall 2024, section W03*
 
-## KTH
-### Teaching Assistant
-<ul>
-<!-- 	<li>SF2520 Applied Numerical Methods -- Spring 2022</li> -->
-	<li>SF2520 Applied Numerical Methods -- Autumn 2022</li>
-</ul>
+## Xiangtan University
+
+- Mathematical Statistics (graduate course) *Spring 2024*
+- C Programming (undergraduate course) *Spring 2024*
+
+## KTH Royal Institute of Technology
+
+### Teaching assistant
+
+- `SF2520` Applied Numerical Methods *Autumn 2022*
+{% comment %}- `SF2520` Applied Numerical Methods *Spring 2022*{% endcomment %}
 
 ## University of Utah
-### Instructor
-<ul>
-	<li>Math 2280: Introduction to Differential Equations -- Summer 2018</li>
-	<li>Math 1320: Engineering Calculus II -- Spring 2018, Fall 2018, Spring 2019</li>
-	<li>Math 1311: Accelerated (Honors) Engineering Calculus I -- Fall 2017</li>
-	<li>Math 1220: Calculus II -- Summer 2016</li>
-	<li>Math 2250: Differential Equations and Linear Algebra -- Spring 2016, Spring 2017</li>
-	<li>Math 1060: Trigonometry -- Fall 2015 </li>
-    <li>Math 1090: College Algebra for Business and Social Sciences -- Spring 2015</li>
-</ul>
 
-### Teaching Assistant
-<ul>
-	<li>Math 1320: Engineering Calculus II -- Spring 2014</li>
-	<li>Math 2250: Differential Equations and Linear Algebra -- Fall 2013, Fall 2014, Fall 2016</li>
-</ul>
+### Instructor
+
+- `Math 2280` Introduction to Differential Equations *Summer 2018*
+- `Math 1320` Engineering Calculus II *Spring 2018, Fall 2018, Spring 2019*
+- `Math 1311` Accelerated (Honors) Engineering Calculus I *Fall 2017*
+- `Math 1220` Calculus II *Summer 2016*
+- `Math 2250` Differential Equations and Linear Algebra *Spring 2016, Spring 2017*
+- `Math 1060` Trigonometry *Fall 2015*
+- `Math 1090` College Algebra for Business and Social Sciences *Spring 2015*
+
+### Teaching assistant
+
+- `Math 1320` Engineering Calculus II *Spring 2014*
+- `Math 2250` Differential Equations and Linear Algebra *Fall 2013, Fall 2014, Fall 2016*

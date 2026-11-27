@@ -1,16 +1,18 @@
 ---
-layout: archive
-title: "Misc"
+title: Misc
 permalink: /misc/
-author_profile: true
+class: links
 ---
 
-* [Fast Direct Solvers for Elliptic PDEs](https://math.dartmouth.edu/~fastdirect/mat.php)
-* [FFTW3](http://www.fftw.org)
-* [FMM2D](https://github.com/flatironinstitute/fmm2d)
-* [NA Seminars @ KTH 2021-2023](https://qingxiamath.github.io/seminars/)
-* [Overture framework](https://www.overtureframework.org)
-* [Paraview](https://www.paraview.org)
-* [PETSc](https://www.mcs.anl.gov/petsc/)
+## Software and resources
 
+- [Fast Direct Solvers for Elliptic PDEs](https://math.dartmouth.edu/~fastdirect/mat.php)
+- [FFTW](https://www.fftw.org)
+- [FMM2D](https://github.com/flatironinstitute/fmm2d)
+- [Overture framework](https://www.overtureframework.org)
+- [ParaView](https://www.paraview.org)
+- [PETSc](https://petsc.org)
 
+## Archive
+
+- [Numerical Analysis Seminar at KTH, 2021–2023](/seminars/)

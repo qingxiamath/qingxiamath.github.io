@@ -1,0 +1,15 @@
+---
+title: Publications
+permalink: /publications/
+class: publications
+description: Journal articles and arXiv papers by Qing Xia.
+---
+{%- comment -%}
+  This page is generated from _data/publications.yml, in the order of that file.
+  Edit that file, not this one.
+{%- endcomment -%}
+<ol class="pubs">
+  {%- for p in site.data.publications %}
+  {% include pub.html pub=p %}
+  {%- endfor %}
+</ol>

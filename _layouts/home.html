@@ -1,0 +1,88 @@
+---
+layout: default
+---
+{%- assign a = site.author -%}
+<section class="hero" aria-labelledby="name">
+  <img class="hero__photo" src="{{ a.photo | relative_url }}" alt="Portrait of {{ a.name }}" width="480" height="480">
+  <div class="hero__text">
+    <h1 class="hero__name" id="name">{{ a.name }}</h1>
+    <p class="hero__role">{{ a.position }}<br><span class="hero__affil">{{ a.affiliation }}</span></p>
+  </div>
+  <ul class="hero__links">
+    <li><a href="#contact" data-u="{{ a.email.user }}" data-d="{{ a.email.domain }}">{% include icon.html name="email" %}<span>Email</span></a></li>
+    {%- for l in a.links %}
+    <li><a href="{{ l.url }}">{% include icon.html name=l.icon %}<span>{{ l.name }}</span></a></li>
+    {%- endfor %}
+    <li><a href="{{ '/cv/' | relative_url }}">{% include icon.html name="cv" %}<span>CV</span></a></li>
+  </ul>
+</section>
+
+<section class="home-section bio prose" aria-label="About">
+{{ content }}
+</section>
+
+{%- if page.interests %}
+<section class="home-section" aria-labelledby="research-h">
+  <div class="section-head">
+    <h2 class="section-label" id="research-h">Research interests</h2>
+    <a class="more" href="{{ '/research/' | relative_url }}">Research overview <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="research">
+    <ul class="interests">
+      {%- for item in page.interests %}
+      <li>{{ item }}</li>
+      {%- endfor %}
+    </ul>
+    <figure class="research__figure">
+      {%- comment %}
+        Still images, animation textures, the lens outline and data-amp (_data/wavefield.yml) are
+        written by tools/make_wave.py. assets/js/wavefield.js runs the animation.
+      {% endcomment %}
+      <div class="wavefig"{% if page.animate_figure %} data-re="{{ '/images/wave-re.webp' | relative_url }}" data-im="{{ '/images/wave-im.webp' | relative_url }}" data-amp="{{ site.data.wavefield.amp }}"{% endif %}>
+        <picture>
+          <source srcset="{{ '/images/wave-dark.webp' | relative_url }}" media="(prefers-color-scheme: dark)">
+          <img src="{{ '/images/wave-light.webp' | relative_url }}" width="960" height="720" decoding="async" alt="{{ page.figure_alt }}">
+        </picture>
+        {%- if page.animate_figure %}
+        <canvas aria-hidden="true"></canvas>
+        {%- endif %}
+        {% include wave-lens.svg %}
+        {%- if page.animate_figure %}
+        <button class="wavefig__toggle" type="button" aria-label="Pause animation" hidden>
+          <svg class="i-pause" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4.5 3h2.5v10H4.5zM9 3h2.5v10H9z"/></svg>
+          <svg class="i-play" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M5 2.8 13 8l-8 5.2z"/></svg>
+        </button>
+        {%- endif %}
+      </div>
+      {%- if page.figure_caption %}
+      <figcaption>{{ page.figure_caption | markdownify | remove: '<p>' | remove: '</p>' | strip }}</figcaption>
+      {%- endif %}
+    </figure>
+  </div>
+</section>
+{%- if page.animate_figure %}
+<script src="{{ '/assets/js/wavefield.js' | relative_url }}" defer></script>
+{%- endif %}
+{%- endif %}
+
+<section class="home-section" aria-labelledby="recent-h">
+  <div class="section-head">
+    <h2 class="section-label" id="recent-h">Recent papers</h2>
+    <a class="more" href="{{ '/publications/' | relative_url }}">All publications <span aria-hidden="true">→</span></a>
+  </div>
+  <ol class="pubs">
+    {%- for p in site.data.publications limit: 4 %}
+    {% include pub.html pub=p %}
+    {%- endfor %}
+  </ol>
+</section>
+
+<section class="home-section contact" id="contact" aria-labelledby="contact-h">
+  <h2 class="section-label" id="contact-h">Contact</h2>
+  <address>
+    {%- for line in a.address %}
+    {{ line }}<br>
+    {%- endfor %}
+    <a href="#contact" data-u="{{ a.email.user }}" data-d="{{ a.email.domain }}" data-reveal>{{ a.email.user }} [at] {{ a.email.domain | replace: ".", " [dot] " }}</a>
+  </address>
+</section>

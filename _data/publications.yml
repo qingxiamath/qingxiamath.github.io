@@ -1,0 +1,118 @@
+# Publications, newest first. The site lists them in this order; the home page shows the first four.
+#
+# To add a paper, copy an entry and change it:
+#   title:    the paper's title
+#   authors:  names as printed on the paper; "Q. Xia" is shown in bold
+#   year:     year of publication, for your records (not shown on the site)
+#   venue:    journal name; leave it out for a preprint
+#   details:  volume (year), issue, pages, printed after the journal name
+#   doi:      the DOI only, without https://doi.org/
+#   arxiv:    the arXiv number only, in quotes, e.g. "2502.05507"
+#   pdf:      a link to a PDF (optional)
+#
+# A paper without a journal shows only its arXiv number.
+# Put quotes around any text that contains a colon.
+
+- title: "An unfitted boundary algebraic equation method with Calderón preconditioning for 2D Stokes flow in irregular geometry"
+  authors: ["W. Ying", "Q. Xia"]
+  year: 2026
+  arxiv: "2607.21295"
+
+- title: "An unfitted boundary algebraic equation method with static-dynamic reduction for evolving implicit geometries"
+  authors: ["Y. Huang", "Q. Xia"]
+  year: 2026
+  arxiv: "2607.14808"
+
+- title: "Infinite-lattice discrete Calderon projection via the lattice Green's function for active noise shielding and confinement"
+  authors: ["Q. Xia"]
+  year: 2026
+  arxiv: "2606.16192"
+
+- title: "A penalty-free bulk–surface CutFEM stabilized by lattice Green's function extensions"
+  authors: ["Q. Xia"]
+  year: 2026
+  arxiv: "2605.06329"
+
+- title: "Synthetic Fluency and Epistemic Offloading in Undergraduate Mathematics in the Age of AI"
+  authors: ["S. Wang", "Q. Xia", "Q. Ye"]
+  year: 2025
+  arxiv: "2512.21045"
+
+- title: "Unfitted boundary algebraic equation method based on difference potentials and lattice Green's function in 3D"
+  authors: ["Q. Xia"]
+  year: 2026
+  venue: "Adv. Comput. Math."
+  details: "52 (2026), 78"
+  doi: "10.1007/s10444-026-10346-z"
+  arxiv: "2502.05507"
+
+- title: "Unfitted Lattice Green's Function Method for Exterior Scattering in Complex Geometry"
+  authors: ["S. Wang", "Q. Xia"]
+  year: 2026
+  venue: "IEEE Transactions on Antennas and Propagation"
+  details: "74 (2026), no. 7, 6740–6747"
+  doi: "10.1109/TAP.2026.3684999"
+  arxiv: "2511.14346"
+
+- title: "A geometrically robust unfitted boundary algebraic equation method based on discrete potentials and local basis functions"
+  authors: ["Q. Xia"]
+  year: 2026
+  venue: "J. Comput. Phys."
+  details: "561 (2026), 114957"
+  doi: "10.1016/j.jcp.2026.114957"
+  arxiv: "2509.01380"
+
+- title: "Local-basis Difference Potentials Method for elliptic PDEs in complex geometry"
+  authors: ["Q. Xia"]
+  year: 2023
+  venue: "J. Comput. Phys."
+  details: "488 (2023), 112246"
+  doi: "10.1016/j.jcp.2023.112246"
+  arxiv: "2211.06133"
+
+- title: "High-order accurate schemes for Maxwell's equations with nonlinear active media and material interfaces"
+  authors: ["Q. Xia", "J. W. Banks", "W. D. Henshaw", "A. V. Kildishev", "G. Kovacic", "L. J. Prokopeva", "D. W. Schwendeman"]
+  year: 2022
+  venue: "J. Comput. Phys."
+  details: "456 (2022), 111051"
+  doi: "10.1016/j.jcp.2022.111051"
+  arxiv: "2108.09519"
+
+- title: "Difference potentials method for models with dynamic boundary conditions and bulk-surface problems"
+  authors: ["Y. Epshteyn", "Q. Xia"]
+  year: 2020
+  venue: "Adv. Comput. Math."
+  details: "46 (2020), 67"
+  doi: "10.1007/s10444-020-09798-8"
+  arxiv: "1904.08362"
+
+- title: "Efficient numerical algorithms based on difference potentials for chemotaxis systems in 3D"
+  authors: ["Y. Epshteyn", "Q. Xia"]
+  year: 2019
+  venue: "J. Sci. Comput."
+  details: "80 (2019), no. 1, 26–59"
+  doi: "10.1007/s10915-019-00928-z"
+  arxiv: "1811.03557"
+
+- title: "High-order numerical methods for 2D parabolic problems in single and composite domains"
+  authors: ["G. Ludvigsson", "K. R. Steffen", "S. Sticko", "S. Wang", "Q. Xia", "Y. Epshteyn", "G. Kreiss"]
+  year: 2018
+  venue: "J. Sci. Comput."
+  details: "76 (2018), no. 2, 812–847"
+  doi: "10.1007/s10915-017-0637-y"
+  arxiv: "1707.08459"
+
+- title: "High-order accurate methods based on difference potentials for 2D parabolic interface models"
+  authors: ["J. Albright", "Y. Epshteyn", "Q. Xia"]
+  year: 2017
+  venue: "Commun. Math. Sci."
+  details: "15 (2017), no. 4, 985–1019"
+  doi: "10.4310/CMS.2017.v15.n4.a4"
+  pdf: "http://www.math.utah.edu/~epshteyn/Albright_Epshteyn_Xia_draft.pdf"
+
+- title: "High-order numerical schemes based on difference potentials for 2D elliptic problems with material interfaces"
+  authors: ["J. Albright", "Y. Epshteyn", "M. Medvinsky", "Q. Xia"]
+  year: 2017
+  venue: "Appl. Numer. Math."
+  details: "111 (2017), 64–91"
+  doi: "10.1016/j.apnum.2016.08.017"

@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<article class="page{% if page.class %} page--{{ page.class }}{% endif %}">
+  <header class="page-header">
+    {%- if page.back %}
+    <a class="page-back" href="{{ page.back | relative_url }}"><span aria-hidden="true">←</span> {{ page.back_title | default: "Back" }}</a>
+    {%- endif %}
+    <h1 class="page-title">{{ page.title }}</h1>
+    {%- if page.lede %}
+    <p class="page-lede">{{ page.lede | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+    {%- endif %}
+  </header>
+  <div class="prose">
+{{ content }}
+  </div>
+</article>

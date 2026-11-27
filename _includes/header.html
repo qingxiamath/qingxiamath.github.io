@@ -1,0 +1,11 @@
+{%- assign current = page.nav | default: page.url -%}
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="site-title" href="{{ '/' | relative_url }}"{% if page.url == "/" %} aria-current="page"{% endif %}>{{ site.title }}</a>
+    <nav class="site-nav" aria-label="Main">
+      {%- for link in site.data.navigation.main %}
+      <a href="{{ link.url | relative_url }}"{% if current == link.url %} aria-current="page"{% endif %}>{{ link.title }}</a>
+      {%- endfor %}
+    </nav>
+  </div>
+</header>

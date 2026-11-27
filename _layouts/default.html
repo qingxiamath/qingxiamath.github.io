@@ -1,31 +1,29 @@
----
-layout: compress
----
-
-{% include base_path %}
-
 <!doctype html>
-<html lang="{{ site.locale | slice: 0,2 }}" class="no-js">
-  <head>
-    {% include head.html %}
-    {% include head/custom.html %}
-  </head>
-
-  <body>
-
-    {% include browser-upgrade.html %}
-    {% include masthead.html %}
-
-    {{ content }}
-
-    <div class="page__footer">
-      <footer>
-        {% include footer/custom.html %}
-        {% include footer.html %}
-      </footer>
-    </div>
-
-    {% include scripts.html %}
-
-  </body>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+{% include head.html %}
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+{% include header.html %}
+<main id="main" class="wrap">
+{{ content }}
+</main>
+{% include footer.html %}
+<script>
+  // Email links: the address is put together here so it never appears in the page source.
+  document.querySelectorAll("a[data-u]").forEach(function (a) {
+    var e = a.getAttribute("data-u") + "@" + a.getAttribute("data-d");
+    a.href = "mailto:" + e;
+    if (a.hasAttribute("data-reveal")) a.textContent = e;
+  });
+  // Links to other sites open in a new tab; links within this site stay in the same tab.
+  document.querySelectorAll('a[href^="http"]').forEach(function (a) {
+    if (a.hostname !== location.hostname) {
+      a.target = "_blank";
+      a.rel = "noopener";
+    }
+  });
+</script>
+</body>
 </html>

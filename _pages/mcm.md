@@ -1,8 +1,8 @@
 ---
-layout: archive
 title: "Mathematical Modeling Competition"
 permalink: /mcm/
-author_profile: false
+back: /modeling/
+back_title: Competition in Modeling
 ---
 
 ## CUMCM

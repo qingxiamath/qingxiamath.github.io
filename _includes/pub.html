@@ -1,0 +1,29 @@
+{%- comment -%}
+  One publication from _data/publications.yml. Usage: {% include pub.html pub=p %}
+  The title links to the DOI, else arXiv, else the PDF.
+{%- endcomment -%}
+{%- assign p = include.pub -%}
+{%- assign main_url = nil -%}
+{%- if p.doi -%}{%- assign main_url = "https://doi.org/" | append: p.doi -%}
+{%- elsif p.arxiv -%}{%- assign main_url = "https://arxiv.org/abs/" | append: p.arxiv -%}
+{%- elsif p.pdf -%}{%- assign main_url = p.pdf -%}{%- endif -%}
+{%- assign title = p.title | markdownify | remove: "<p>" | remove: "</p>" | strip -%}
+<li class="pub">
+  <p class="pub__title">{% if main_url %}<a href="{{ main_url }}">{{ title }}</a>{% else %}{{ title }}{% endif %}</p>
+  <p class="pub__authors">
+    {%- for name in p.authors -%}
+      {%- if forloop.last and forloop.length > 1 %} and {% elsif forloop.first == false %}, {% endif -%}
+      {%- if name == site.author.short_name -%}<strong>{{ name }}</strong>{%- else -%}{{ name }}{%- endif -%}
+    {%- endfor -%}
+  </p>
+  <p class="pub__meta">
+    {%- if p.venue %}
+    <span class="pub__venue"><em>{{ p.venue }}</em>{% if p.details %} {{ p.details }}{% endif %}</span>
+    {%- endif %}
+    <span class="chips">
+      {%- if p.doi %}<a class="chip" href="https://doi.org/{{ p.doi }}">DOI</a>{% endif -%}
+      {%- if p.arxiv %}<a class="chip" href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv:{{ p.arxiv }}</a>{% endif -%}
+      {%- if p.pdf %}<a class="chip" href="{{ p.pdf }}">PDF</a>{% endif -%}
+    </span>
+  </p>
+</li>
